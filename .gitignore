@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+.idea/
+.vscode/
+*.local
+node_modules/
+.env
+.figma/
+*.fig.bak
